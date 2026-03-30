@@ -47,25 +47,6 @@ hotel-website/
 
 ---
 
-## ⚙️ Setup Instructions
-
-### Frontend
-
-```bash
-cd hotel-booking-frontend
-npm install
-npm run dev
-```
-
-### Backend
-
-```bash
-cd backend
-mvn spring-boot:run
-```
-
----
-
 ## 🔑 Authentication Flow
 
 1. User logs in
@@ -75,15 +56,11 @@ mvn spring-boot:run
 
 ---
 
-## 📸 Screenshots
 
-(Add screenshots here later)
+## 👨‍💻 Team Name
 
----
+Core Visinaries
 
-## 👨‍💻 Author
-
-Gowtham M R
 
 ---
 
